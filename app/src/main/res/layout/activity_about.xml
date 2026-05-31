@@ -37,7 +37,7 @@
             android:id="@+id/tvWebsite"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="https://github.com/YOURUSERNAME"
+            android:text="https://github.com/razuahh/ElectricityBillCalculator_01"
             android:textColor="#0000FF"/>
 
         <TextView
