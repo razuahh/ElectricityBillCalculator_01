@@ -14,7 +14,7 @@
             android:layout_width="150dp"
             android:layout_height="150dp"
             android:layout_gravity="center"
-            android:src="@drawable/profile"/>
+            android:src="@drawable/images"/>
 
         <TextView
             android:layout_width="wrap_content"
@@ -30,7 +30,8 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="ICT602 Mobile Technology and Development"/>
+            android:text="ICT602 Mobile Technology and Development
+            CDCS2405C"/>
 
         <TextView
             android:id="@+id/tvWebsite"
